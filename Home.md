@@ -2,6 +2,7 @@
 Explicar la BBDD
 La nostra aplicació es compon d'usuaris que fan transaccions entre ells mitjançant el crèdit social com a moneda de canvi. 
 Cada usuari disposarà d’una contrasenya i tindrà guardada en l’aplicació aquestes dades personals:
+
 -Nom
 
 -Cognoms
