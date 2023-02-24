@@ -25,7 +25,7 @@ Les transferències estaran desades a la taula, la informació que desarem de le
 
 **-Acceptada**, es una variable de tipus enum que ens indica si la transferència esta oberta a l'espera de ser aceptada o si ha estat tancada ja sigui acceptada o rebutjada. Tenim de moment 5 estats possibles _'waitingAcceptance'_, quan esta oberta esperant a que sigui confirmada i tancada _'acceptedByUser'_ ha estat acceptada i s'ha fet el pagament, _'rejectedByUser'_ l'usuari ha decidit no fer la transferencia, _'insufficient balance'_ l'usuari ha acceptat però la base de dades ha trobat que no te saldo suficient i ha rebutjat la transferencia, _'otherError'_ per altres possibles errors.
 
-**-Data y hora en que es crea la transferència*, quan un dels usuaris, normalment el que desitja rebre un pagament, crea una transferència a la base de dades.
+**-Data y hora en que es crea la transferència**, quan un dels usuaris, normalment el que desitja rebre un pagament, crea una transferència a la base de dades.
 
 **-Data y hora en que s’ordena la transferència**, quan l’usuari confirma la transferència apretant el botó d’enviar o confirmar, aquesta es comença a processar.
 
