@@ -43,4 +43,4 @@ La taula en qüestió tindrà aquestes columnes:
 
 -El rol que l’usuari que esta en aquesta fila te, si es l’emissor o el receptor respecte a la transferència.
 
-Glossari: https://github.com/username/repoA/wiki/PageName
+Glossari: https://github.com/JAE-Team/NodeJS-API/wiki/Glossari-IETI_Corn
