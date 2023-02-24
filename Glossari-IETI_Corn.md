@@ -1,4 +1,4 @@
--**Moneda/Crèdit social:** Es un element, no tangible i quantificable, utilitzat per a l’intercanvi de bens i serveis entre persones, actuant com un dipositari del valor d’aquests bens i serveis. El seu valor es fonamenta en el consens i l’acceptació de tots els usuaris.
+-**_Moneda/Crèdit social:_** Es un element, no tangible i quantificable, utilitzat per a l’intercanvi de bens i serveis entre persones, actuant com un dipositari del valor d’aquests bens i serveis. El seu valor es fonamenta en el consens i l’acceptació de tots els usuaris.
 
 -**Token:** El token es un identificador únic de cada transacció, esta generat aleatòriament. A mes, a partir del token es crea a l’aplicació mòbil un codi QR que serveix per confirmar transaccions entre dos dispositius.
 
