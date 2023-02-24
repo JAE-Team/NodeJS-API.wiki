@@ -13,3 +13,4 @@
 **Moneder:** Es un element associat a un compte utilitzat per guardar la moneda social, on figura el saldo que te el compte. 
 
 **Usuari:** La persona en possessió d’un compte que associa amb el seu numero de telèfon o correu electrònic, clau publica i disposa de les credencials per entrar (clau privada).
+
