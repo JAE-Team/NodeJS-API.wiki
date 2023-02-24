@@ -3,27 +3,27 @@
 La nostra aplicació es compon d'usuaris que fan transaccions entre ells mitjançant el crèdit social com a moneda de canvi. 
 Cada usuari disposarà d’una contrasenya i tindrà guardada en l’aplicació aquestes dades personals:
 
--Nom
+**-Nom**
 
--Cognoms
+**-Cognoms**
 
--Correu electrònic
+**-Correu electrònic**
 
--Telèfon, que de moment farem servir com a clau primària
+**-Telèfon, que de moment farem servir com a clau primària**
 
--Contrasenya, la clau privada amb la que l’usuari accedeix al seu compte de l’aplicació.
+**-Contraseny**a, la clau privada amb la que l’usuari accedeix al seu compte de l’aplicació.
 
 Les transferències estaran desades a la taula, la informació que desarem de les transferències serà:
 
--Token, aquest actua com a identificador de la transacció, serà únic per a cadascuna i generat aleatòriament quan es fa la transacció.
+**-Token**, aquest actua com a identificador de la transacció, serà únic per a cadascuna i generat aleatòriament quan es fa la transacció.
 
--Usuari Origen o pagador, es l’identificador de l’usuari que envia la transferència
+**-Usuari Origen o pagador**, es l’identificador de l’usuari que envia la transferència
 
--Usuari Destí o beneficiari, es l’usuari que rep la transferència
+**-Usuari Destí o beneficiari**, es l’usuari que rep la transferència
 
--Quantitat, es la quantitat de crèdit social que s’envia en la transferència
+**-Quantitat**, es la quantitat de crèdit social que s’envia en la transferència
 
--Acceptada, es una variable booleana que ens indica si la transferència s’ha pogut executar correctament o no, en cas de que no sigui acceptada aquests diners no s’hauran transferit
+**-Acceptada**, es una variable de tipus enum que ens indica si la transferència esta oberta a l'espera de ser aceptada o si ha estat tancada ja sigui acceptada o rebutjada. Tenim de moment 5 estats possibles _'waitingAcceptance'_, quan esta oberta esperant a que sigui confirmada i tancada _'acceptedByUser'_ ha estat acceptada i s'ha fet el pagament, _'rejectedByUser'_ l'usuari ha decidit no fer la transferencia, _'insufficient balance'_ l'usuari ha acceptat però la base de dades ha trobat que no te saldo suficient i ha rebutjat la transferencia, _'otherError'_ per altres possibles errors.
 
 -Data y hora en que s’ordena la transferència, quan l’usuari confirma la transferència apretant el botó d’enviar o confirmar, aquesta es comença a processar.
 
