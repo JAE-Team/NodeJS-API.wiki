@@ -42,3 +42,5 @@ La taula en qüestió tindrà aquestes columnes:
 -Identificador de la transacció, el token d’aquesta transacció, clau forana de la taula de transaccions.
 
 -El rol que l’usuari que esta en aquesta fila te, si es l’emissor o el receptor respecte a la transferència.
+
+Glossari: https://github.com/username/repoA/wiki/PageName
