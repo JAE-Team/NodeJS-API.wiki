@@ -5,6 +5,7 @@
 -**Transacció:** Procediment on es mou moneda social d’un compte registrat a un altre compte registrat, com a forma de pagar per algun servei, producte o com a donació voluntària. Una transacció consta com a mínim d’un usuari que emet la moneda social des del seu moneder (usuari beneficiari), i un usuari que rep la moneda social al seu moneder (usuari pagador), les dues parts mínimes que participen.
  
 Les transaccions s’enregistren totes a la base de dades i cada una es única. Les transaccions, un cop es creen per iniciativa d'un usuari passen a estar **obertes**. Un cop obertes han de ser confirmades o rebutjades per l'altre usuari que forma part de la transacció. Mentre la transacció esta oberta, s'aniran emmagatzemant dades, com les hores en que es crea i s'accepta, la quantitat que es transferirà o si es rebutjada algunes raons bàsiques. 
+
 Un cop s'hagi efectuat la transacció o s'hagi rebutjat, aquesta passarà a estar **tancada**, es a dir finalitzada. Un cop tancada s'emmagatzemarà definitivament a la base de dades, independentment de si ha estat acceptada o rebutjada. Un cop tancada la transacció estarà emmagatzemada definitivament sense possibilitat de fer canvis.
 
 
