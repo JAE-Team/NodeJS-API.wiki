@@ -3,3 +3,4 @@
 - [Glossari IETI Corn](Glossari-IETI_Corn)
 - Endpoints
   - [/getProfile](getProfile)
+  - [/signup](signup)
