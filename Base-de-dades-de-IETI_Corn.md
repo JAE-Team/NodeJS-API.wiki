@@ -2,7 +2,9 @@
 
 La nostra aplicació es compon d'usuaris que fan transaccions entre ells mitjançant el crèdit social com a moneda de canvi. 
 Cada usuari disposarà d’una contrasenya i tindrà guardada en l’aplicació aquestes dades personals (Columnes de la taula **users**):
+
 ![image](https://user-images.githubusercontent.com/92680605/223198711-2fc49073-2a63-40b8-80e3-f16d9877484a.png)
+
 
 **-"id"**, identificador únic de l'usuari dins la taula i la clau primària
 
@@ -25,6 +27,8 @@ Cada usuari disposarà d’una contrasenya i tindrà guardada en l’aplicació 
 **-sessionToken**, el token associat amb l'inici de sessió de l'usuari.
 
 Les transferències (Taula **transactions**) estaran desades a la taula, la informació que desarem de les transferències serà:
+
+
 ![image](https://user-images.githubusercontent.com/92680605/223198782-6caff9c9-c830-478b-b281-abb52ebc6996.png)
 
 
