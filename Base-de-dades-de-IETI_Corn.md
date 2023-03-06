@@ -3,15 +3,23 @@
 La nostra aplicació es compon d'usuaris que fan transaccions entre ells mitjançant el crèdit social com a moneda de canvi. 
 Cada usuari disposarà d’una contrasenya i tindrà guardada en l’aplicació aquestes dades personals:
 
-**-"Name", el nom de l'usuari**
+**-"Name"**, el nom de l'usuari
 
-**-"Surname", els cognoms de l'usuari**
+**-"Surname", els cognoms de l'usuari
 
-**-"Email", el correu electrònic d'aquest usuari**
+**-"Email"**, el correu elect**rònic d'aquest usuari
 
-**-"Phone", Telèfon, que de moment farem servir com a clau primària**
+**-"userId"**, el Telèfon, que de moment farem servir com a identificador d'usuaris
 
-**-Contrasenya**, la clau privada amb la que l’usuari accedeix al seu compte de l’aplicació.
+**-userPassword**, Contrasenya, la clau privada amb la que l’usuari accedeix al seu compte de l’aplicació.
+
+**-userBalance**, la quantitat de moneda social que te l'usuari, es calcula a combinant les transaccions on rep moneda amb les transaccions on envia moneda.
+
+**-userStatus**, ens informa de si en aquest moment el nostre usuari esta actiu.
+
+**-lastStatusChange**, la hora on s'ha establert l'estatus d'usuari que tenim ara.
+
+**-sessionToken**, el token associat amb l'inici de sessió de l'usuari.
 
 Les transferències estaran desades a la taula, la informació que desarem de les transferències serà:
 
