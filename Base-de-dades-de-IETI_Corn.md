@@ -7,11 +7,11 @@ Cada usuari disposarà d’una contrasenya i tindrà guardada en l’aplicació 
 
 **-"Surname", els cognoms de l'usuari**
 
-**-Correu electrònic**
+**-"Email", el correu electrònic d'aquest usuari**
 
-**-Telèfon, que de moment farem servir com a clau primària**
+**-"Phone", Telèfon, que de moment farem servir com a clau primària**
 
-**-Contraseny**a, la clau privada amb la que l’usuari accedeix al seu compte de l’aplicació.
+**-Contrasenya**, la clau privada amb la que l’usuari accedeix al seu compte de l’aplicació.
 
 Les transferències estaran desades a la taula, la informació que desarem de les transferències serà:
 
