@@ -16,6 +16,8 @@ Un cop s'hagi efectuat la transacció o s'hagi rebutjat, aquesta passarà a esta
 
 -**_Usuari Beneficiari:_** Es qualsevol usuari que en un moment donat desitja rebre moneda social d’una transacció.
 
--**_Token:_** El token es un identificador únic de cada transacció, esta generat aleatòriament. A mes, a partir del token es crea a l’aplicació mòbil un codi QR que serveix per confirmar transaccions entre dos dispositius.
+-**_Token:_** El token es un identificador únic generat aleatoriament. En la nostra aplicació els tokens tenen dos funcions. 
+**Token de transacció:** Com a identificadors unics de cada transacció, al inicial l'usuari una transacció, es genera un token aleatoriament. A mes, a partir del token de transacció es crea a l’aplicació mòbil un codi QR que serveix per confirmar transaccions entre dos dispositius.
+**Token de sessió:** Associat a un inici de sessió per part d'un Usuari. La identificació dins del nostre sistema amb un token de sessió ens permet que s'accedeixin menys cops a dades sensibles com es la contrasenya de l'usuari.
 
 -**_Enllaçament per QR:_** L'usuari pagador necessita fer algunes comprovacions a la base de dades del sistema abans de confirmar el pagament. Principalment que existeix una conta on arribarà la moneda social i que un cop s'efectuï aquest pagament, es confirmi que s'ha fet al sistema i es tanqui. La lectura del codi QR permet a l'usuari fer aquestes comprovacions, ja que el QR esta enllaçat amb el token de la transacció.
