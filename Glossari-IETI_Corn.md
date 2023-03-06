@@ -18,7 +18,7 @@ Un cop s'hagi efectuat la transacció o s'hagi rebutjat, aquesta passarà a esta
 
 -**_Token:_** El token es un identificador únic generat aleatoriament. En la nostra aplicació els tokens tenen dos funcions.
  
-**Token de transacció:** Com a identificadors unics de cada transacció, al inicial l'usuari una transacció, es genera un token aleatoriament. A 
+**Token de transacció:** Com a identificadors unics de cada transacció, al iniciar l'usuari una transacció, es genera un token aleatoriament. A 
 mes, a partir del token de transacció es crea a l’aplicació mòbil un codi QR que serveix per confirmar transaccions entre dos dispositius.
 
 **Token de sessió:** Associat a un inici de sessió per part d'un Usuari. La identificació dins del nostre sistema amb un token de sessió ens 
